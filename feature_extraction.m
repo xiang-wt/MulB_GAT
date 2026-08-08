@@ -40,7 +40,7 @@ for ms = 1:4
             data_epoch = data(:,:,ep);  % [channels x time]
             mask = labels_epoch(:,ep)==ms;%Select out the points corresponding to each microstate
             %250ms, ensuring that theta has a complete cycle
-            if sum(mask)<65 %This epoch does not contain the data of this micro-state.
+            if sum(mask)<64 %This epoch does not contain the data of this micro-state.
                 continue
             end
             % Filtering
